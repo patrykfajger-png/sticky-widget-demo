@@ -14,7 +14,7 @@ export const Box: React.FC<any> = ({ children, backgroundColor, borderRadius, pa
 
 // Mock Text component from @opendoor/bricks-next
 export const Text: React.FC<any> = ({ children, tag = 'p', typography, color, marginBottom, ...props }) => {
-  const Tag = tag as keyof JSX.IntrinsicElements;
+  const Tag = tag as keyof React.JSX.IntrinsicElements;
 
   const style: React.CSSProperties = {
     color: color === '$contentPrimary' ? '#000' : color === '$contentTertiary' ? '#666' : color,
